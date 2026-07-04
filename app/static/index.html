@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Real-Time Chat</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <main class="chat-app">
+
+        <header class="app-header">
+            <div>
+                <h1>Real-Time Chat</h1>
+                <p>FastAPI + WebSockets</p>
+            </div>
+
+            <span
+                id="connection-status"
+                class="status offline"
+            >
+                Offline
+            </span>
+        </header>
+
+
+        <section class="connection-section">
+
+            <input
+                id="user-id"
+                type="number"
+                placeholder="Your user ID"
+            >
+
+            <button id="connect-button">
+                Connect
+            </button>
+
+        </section>
+
+
+        <section
+            id="digest"
+            class="digest hidden"
+        >
+        </section>
+
+
+        <section class="receiver-section">
+
+            <input
+                id="receiver-id"
+                type="number"
+                placeholder="Receiver ID"
+            >
+
+            <button id="load-chat-button">
+                Load Chat
+            </button>
+
+        </section>
+
+
+        <section
+            id="messages"
+            class="messages"
+        >
+            <p class="empty-message">
+                Connect and load a chat.
+            </p>
+        </section>
+
+
+        <section class="message-input">
+
+            <input
+                id="message"
+                type="text"
+                placeholder="Type a message..."
+                autocomplete="off"
+            >
+
+            <button id="send-button">
+                Send
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script src="/script.js"></script>
+
+</body>
+
+</html>
